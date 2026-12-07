@@ -5,11 +5,11 @@ pipeline {
     environment {
         AWS_REGION     = 'ap-southeast-3'
         AWS_ACCOUNT_ID = '043105573013'
-        ECR_REPOSITORY = 'jenkins-demo'
+        ECR_REPOSITORY = 'eticket'
 
         ECR_REGISTRY = '043105573013.dkr.ecr.ap-southeast-3.amazonaws.com'
 
-        IMAGE_NAME = 'jenkins-demo'
+        IMAGE_NAME = 'eticket'
     }
 
     stages {
